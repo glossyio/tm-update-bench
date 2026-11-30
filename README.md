@@ -87,3 +87,5 @@ Dashboard sample, using the granular backend data
 
 Air Quality sample
 ![air-quality-sample](static/img/aq-dash1.png)
+
+This copy is a test bench for the Software update page.
